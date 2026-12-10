@@ -13,8 +13,8 @@ import os
 import sys
 
 LINE = (
-    "I hit print at 8:59 for a 9 a.m. deadline and the printer answered "
-    "with silence \u2014 which is still, technically, a statement."
+    "I hit print at 8:59 for a 9 a.m. deadline and the printer just "
+    "blinked at me like I'd asked it to do the maths."
 )
 
 
